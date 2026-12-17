@@ -1,16 +1,16 @@
 :root {
-  --bg: #f5f6fa;
+  --bg: #f6f6f7;
   --surface: #ffffff;
-  --surface-soft: #eef1f7;
-  --border: #e5e7eb;
-  --text: #141518;
+  --surface-soft: #f0f1f4;
+  --border: #e4e4e7;
+  --text: #171717;
   --text-sub: #475569;
   --text-muted: #64748b;
-  --accent: #ff3366;
-  --accent-hover: #e11d48;
-  --accent-soft: #fff1f5;
-  --accent-text: #be123c;
-  --blue: #067eff;
+  --accent: #171717;
+  --accent-hover: #262626;
+  --accent-soft: #f4f4f5;
+  --accent-text: #171717;
+  --blue: #2563eb;
   --blue-soft: #eff6ff;
   --blue-text: #1d4ed8;
   --green: #10b981;
@@ -135,8 +135,10 @@ body.drawer-open.over-browser .main-scroll {
 }
 
 .search-icon {
-  font-size: 13px;
-  opacity: 0.7;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
   flex-shrink: 0;
 }
 
@@ -224,7 +226,7 @@ body.drawer-open.over-browser .main-scroll {
   width: 32px;
   height: 32px;
   border-radius: 10px;
-  background: linear-gradient(135deg, #ff3366, #ff5f87);
+  background: var(--accent);
   color: #ffffff;
   font-size: 16px;
   font-weight: 800;
@@ -232,7 +234,7 @@ body.drawer-open.over-browser .main-scroll {
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  box-shadow: 0 4px 10px rgba(255, 51, 102, 0.25);
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.14);
 }
 
 .brand-title {
@@ -287,11 +289,11 @@ body.drawer-open.over-browser .main-scroll {
 
 /* Copied Link Banner Card */
 .copied-card {
-  background: #ffffff;
-  border: 1.5px solid #ffd1de;
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 12px;
-  box-shadow: 0 4px 14px rgba(255, 51, 102, 0.08);
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
 }
 
 .copied-head {
@@ -644,6 +646,9 @@ body.drawer-open.over-browser .main-scroll {
 }
 
 .path-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   font-size: 11px;
   font-weight: 700;
   color: var(--blue-text);
@@ -790,7 +795,7 @@ body.drawer-open.over-browser .main-scroll {
 .progress-fill {
   height: 100%;
   border-radius: 999px;
-  background: linear-gradient(90deg, var(--blue), var(--accent));
+  background: var(--accent);
   transition: width 0.25s linear;
 }
 
@@ -857,7 +862,7 @@ body.drawer-open.over-browser .main-scroll {
   width: 64px;
   height: 48px;
   border-radius: 10px;
-  background: linear-gradient(135deg, #1e2230, #334155);
+  background: var(--dark-bar);
   color: #ffffff;
   display: flex;
   flex-direction: column;
@@ -940,8 +945,10 @@ body.drawer-open.over-browser .main-scroll {
 }
 
 .nav-icon {
-  font-size: 19px;
-  line-height: 1.1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
 }
 
 .nav-label {
@@ -1112,7 +1119,7 @@ body.drawer-open.over-browser .main-scroll {
   position: absolute;
   right: 4px;
   top: 4px;
-  background: rgba(6, 126, 255, 0.92);
+  background: rgba(23, 23, 23, 0.86);
   color: #ffffff;
   font-size: 9px;
   font-weight: 700;
@@ -1237,7 +1244,7 @@ body.drawer-open.over-browser .main-scroll {
   border-color: var(--accent);
   background: var(--accent-soft);
   color: var(--accent-text);
-  box-shadow: 0 2px 8px rgba(255, 51, 102, 0.14);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
 }
 
 /* 2-Column Single-Video Quality Grid (item_manual_drawer.xml) */
@@ -1270,7 +1277,7 @@ body.drawer-open.over-browser .main-scroll {
 .quality-card.selected {
   border-color: var(--accent);
   background: var(--accent-soft);
-  box-shadow: 0 3px 10px rgba(255, 51, 102, 0.12);
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.08);
 }
 
 .quality-res {
